@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Summary Component Main</title>
+    <link rel="stylesheet" href="./output/outcss.css" />
+  </head>
+  <body class="bg-gray-200">
+    <header
+      class="sticky top-0 flex flex-col items-center transition-all md:px-5"
+    >
+      <nav
+        class="relative z-50 m-0 flex w-full justify-between rounded-b-2xl bg-gray-900 px-4 py-4 shadow-xl transition-all md:mt-2 md:max-w-4xl md:rounded-2xl lg:mt-7 xl:max-w-5xl"
+      >
+        <div class="flex items-center justify-center gap-5">
+          <!-- icon -->
+          <a href="#">
+            <img class="w-full max-w-8" src="./src/img/favicon-32x32.png" />
+          </a>
+          <!-- search -->
+          <label
+            for="search"
+            class="group flex gap-2 rounded-2xl border-2 border-white px-2 text-gray-500 first-of-type:has-focus:border-white/0 first-of-type:has-focus:ring-4 first-of-type:has-focus:ring-cyan-900"
+          >
+            <img
+              class="w-full max-w-8 cursor-pointer"
+              src="./src/img/search.svg"
+              alt=""
+            />
+            <input
+              type="search"
+              name=""
+              class="py-1 outline-none"
+              id="search"
+            />
+          </label>
+        </div>
+
+        <!-- nav items -->
+        <ul class="hidden items-center justify-center space-x-5 sm:flex">
+          <a
+            class="font-semibold text-green-700 transition-all hover:text-emerald-300"
+            href="#"
+            ><li>Abute me</li></a
+          >
+          <a
+            class="font-semibold text-green-700 transition-all hover:text-emerald-300"
+            href="#"
+            ><li>Shop</li></a
+          >
+          <a
+            class="font-semibold text-green-700 transition-all hover:text-emerald-300"
+            href="#"
+            ><li>Books</li></a
+          >
+
+          <a
+            class="font-semibold text-green-700 transition-all hover:text-emerald-300"
+            href="#"
+            ><li>Home</li></a
+          >
+        </ul>
+
+        <!-- mobile nav -->
+        <div
+          aria-checked="false"
+          id="nav-icon"
+          class="flex cursor-pointer flex-col justify-center gap-1 sm:hidden"
+        >
+          <div class="h-0.5 w-4 bg-green-700"></div>
+          <div class="h-0.5 w-4 bg-green-700"></div>
+          <div class="h-0.5 w-4 bg-green-700"></div>
+        </div>
+      </nav>
+
+      <!-- overlay -->
+      <div
+        class="fixed inset-0 z-20 hidden bg-gray-900/95 opacity-0 transition-all"
+        id="overlay"
+        aria-hidden="true"
+      ></div>
+      <!-- drawer -->
+      <div
+        id="drawer"
+        aria-hidden="true"
+        class="fixed inset-0 -top-full z-40 h-full max-h-120 w-full rounded-b-4xl bg-gray-900 py-30 transition-all"
+      >
+        <ul
+          class="flex h-full flex-col items-center justify-between text-center sm:flex"
+        >
+          <a
+            class="flex h-1/4 w-full items-center justify-center rounded-3xl text-xl font-semibold text-green-700 transition-all active:bg-emerald-600 active:text-emerald-100"
+            href="./index.html"
+            ><li>Abute me</li></a
+          >
+          <a
+            class="flex h-1/4 w-full items-center justify-center rounded-3xl text-xl font-semibold text-green-700 transition-all active:bg-emerald-600 active:text-emerald-100"
+            href="#"
+            ><li>Shop</li></a
+          >
+          <a
+            class="flex h-1/4 w-full items-center justify-center rounded-3xl text-xl font-semibold text-green-700 transition-all active:bg-emerald-600 active:text-emerald-100"
+            href="#"
+            ><li>Books</li></a
+          >
+
+          <a
+            class="flex h-1/4 w-full items-center justify-center rounded-3xl text-xl font-semibold text-green-700 transition-all active:bg-emerald-600 active:text-emerald-100"
+            href="#"
+            ><li>Home</li></a
+          >
+        </ul>
+      </div>
+    </header>
+    <main class="flex flex-col items-center">
+      <!-- content -->
+      <div
+        id="container"
+        class="grid w-full grid-cols-1 justify-between gap-5 self-center rounded-2xl px-4 py-4 transition-all sm:grid-cols-2 md:max-w-4xl md:grid-cols-3 xl:max-w-5xl"
+      >
+        <!-- card -->
+        <div
+          id="card"
+          class="flex flex-col space-y-2 rounded-3xl bg-white px-7 py-6"
+        >
+          <img
+            src="./src/img/illustration-hero.svg"
+            class="aspect-square rounded-2xl object-cover"
+          />
+          <h3 class="font-semibold text-gray-400">Our New Music</h3>
+          <p class="text-sm text-gray-500">
+            You can now download our new music
+          </p>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script src="./src/js/main.js"></script>
+</html>
